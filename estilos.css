@@ -1,0 +1,54 @@
+body {
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    /*Es el tipo de letra*/
+    font-size: 16px;
+    /*Tamaño de la letra*/
+    margin: 5px 15px 5px 15px;
+    /*Margen de la hoja*/
+    padding: 5px;
+    /*Es la distancia entre el texto y el borde*/
+    background-color: white;    
+}
+
+h1,h2,h3,h4,h5,h6 {
+    color: darkslategray; /*El color del texto seleccionado*/
+    font-weight: bold; /*Esto es la negrita en el texto*/
+    text-align: center; /*Esto es para la alineación del texto*/
+    background-color: white; /*Esto es el color del fondo*/
+}
+
+table {
+    margin: auto;
+    color: black;
+}
+
+#a {
+    background-color: cornflowerblue ;
+}
+
+#b {
+    background-color: rgb(75, 189, 235);
+}
+
+#c {
+    background-color: darkseagreen;
+}
+
+#d {
+    background-color: tan;
+}
+
+#e {
+    background-color: rgba(126, 206, 126, 0.434);
+    
+}
+
+#f {
+    background-color: rgba(114, 49, 9, 0.537);
+}
+
+p {
+    margin: auto;
+    text-align: center;
+}
+
